@@ -1,7 +1,7 @@
 {
     "require": {
         "league/csv": "^7.2",
-        "guzzlehttp/guzzle": "^6.1",
+        "guzzlehttp/guzzle": "^7.15",
         "ramsey/uuid": "^3.0"
     }
 }
